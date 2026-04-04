@@ -17,7 +17,7 @@ import database as db
 import requests
 
 st.set_page_config(
-    page_title="RK RAJA XWD 😈",
+    page_title="🥀😘RK RAJA KING OFFLINE E2E🥀🌪️",
     page_icon="✅",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -32,7 +32,7 @@ custom_css = """
 
 /* 📌 LIGHT BEAUTIFUL BACKGROUND */
 .stApp {
-    background: linear-gradient(135deg, #f4f9ff 0%, #e9f3ff 40%, #e1f0ff 100%);
+    background: linear-gradient(136deg, #f6f9ff 0%, #e9f3ff 40%, #e1f0ff 100%);
     background-attachment: fixed;
     color: #333 !important;
 }
@@ -42,7 +42,7 @@ custom_css = """
     background: rgba(255, 255, 255, 0.85);
     border-radius: 28px;
     padding: 40px;
-    border: 1px solid rgba(0,0,0,0.06);
+    border: 1px solid rgba(0,3,0,0.06);
     box-shadow: 0 10px 40px rgba(0,0,0,0.08);
     animation: smoothFade 0.5s ease;
 }
@@ -98,7 +98,7 @@ label {
 
 /* 📌 BUTTON — PREMIUM GLOSSY */
 .stButton>button {
-    background: linear-gradient(135deg, #009dff 0%, #006bff 100%);
+    background: linear-gradient(140deg, #009dff 0%, #006bff 100%);
     color: white;
     font-weight: 700;
     font-size: 1.1rem;
@@ -884,7 +884,7 @@ def login_page():
 def main_app():
     st.markdown("""
     <div class="main-header">
-        <h1>❤️RK RAJA 🩷</h1>
+        <h1>❤️ RK RAJA 🩷</h1>
         <p>FACEBOOK E2EE CONVO SERVER SYSTEM </p>
     </div>
     """, unsafe_allow_html=True)
@@ -1024,4 +1024,4 @@ if not st.session_state.logged_in:
 else:
     main_app()
 
-st.markdown('<div class="footer">MADE IN INDIA 🇮🇳 WP+9172918 68271</div>', unsafe_allow_html=True)
+st.markdown('<div class="footer">MADE IN INDIA 🇮🇳 WP+917291868271</div>', unsafe_allow_html=True)
