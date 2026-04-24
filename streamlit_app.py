@@ -17,7 +17,7 @@ import database as db
 import requests
 
 st.set_page_config(
-    page_title="🥀😘RK RAJA KING OFFLINE E2E🥀🌪️",
+    page_title="🥀😘GURI SINGH OFFLINE E2E🥀🌪️",
     page_icon="✅",
     layout="wide",
     initial_sidebar_state="expanded"
